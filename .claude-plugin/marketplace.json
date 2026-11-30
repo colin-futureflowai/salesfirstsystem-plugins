@@ -1,0 +1,17 @@
+{
+  "name": "salesfirstsystem",
+  "owner": {
+    "name": "Salesfirstsystem"
+  },
+  "metadata": {
+    "description": "Claude plugin of Salesfirstsystem"
+  },
+  "plugins": [
+    {
+      "name": "salesfirstsystem",
+      "source": "./plugins/salesfirstsystem",
+      "description": "Content skills that put their result on the Salesfirstsystem canvas",
+      "version": "1.23.0"
+    }
+  ]
+}

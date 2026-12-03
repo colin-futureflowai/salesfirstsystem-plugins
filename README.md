@@ -1,4 +1,4 @@
-# Salesfirstsystem plugin
+# Sales First System plugin
 
 ```
 /plugin marketplace add colin-futureflowai/salesfirstsystem-plugins
